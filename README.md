@@ -1,13 +1,31 @@
-<h1> my-first-100-days-of-python </h1>
-<h2>this is a journal of all beginner-intermediate python projects i've built since I started learning python as a programming language in September 2026.</h2><br/>
-this repo is a learning commitment to the ability to <strong>think and write codes manually like a classic programmer/engineer.</strong> <br/>
-therefore, this is an <strong>ai-free zone. </strong>
-this repo is mainly based on [100 days of code](https://www.udemy.com/course/100-days-of-code/) <br/>
-all programs are written on PyCharm<br/>
+# My First 100 Days of Python
 
-sources used for coding:<br/>
-Python Doc, Geeks for Geeks, W3Schools, freeCodeCamp
+A journal of the beginner-to-intermediate Python projects I’ve built since I started learning Python as a programming language in September 2026.
 
-<ins>september 2026</ins>: learnt basic python syntax: variables, data types, logical operators and randomization. built the first 4 simple programs<br/>
-<ins>october 2026</ins>: learnt more python concepts: <strong>while for</strong> loops, <strong>input output</strong> functions and dictionary. started building more "complex" programs like caesar cipher, and hangman. <br/> 
-ALSO, built <strong>a first self-designed text based Pokemon Battle game </strong> on day 10. my code is still relatively messier comparing to my instructor's solution, but i am proud and happy with the learning progress. <br/>
+This repository is a commitment to learning how to **think through problems and write code manually, like a programmer or engineer**. I write **100% of the code myself**. I use AI as a learning tool to check my work, understand bugs, and explain complex concepts—not to write code for me.
+
+Most projects are based on [100 Days of Code: The Complete Python Pro Bootcamp](https://www.udemy.com/course/100-days-of-code/). I write my programs in PyCharm.
+
+## Sources I use
+
+- [Python documentation](https://docs.python.org/3/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/)
+- [W3Schools](https://www.w3schools.com/)
+- [freeCodeCamp](https://www.freecodecamp.org/)
+
+## Learning journal
+
+### September 2026
+
+I learned basic Python syntax, including variables, data types, logical operators, and randomization. I built my first four simple programs.
+
+### October 2026
+
+I learned more Python concepts, including `while` and `for` loops, input and output, and dictionaries. I started building more “complex” programs, such as a Caesar cipher and Hangman.
+
+I also built my first self-designed, text-based **Pokémon Battle game** on Day 10. My code was still messier than my instructor’s solution, but I was proud of my progress.
+
+### November 2026
+
+I continued learning about more data types such as dictionaries, then moved toward more challenging projects with a Blackjack capstone. I also learned the basics of object-oriented programming (OOP) through Python quizzes and different projects.
+
