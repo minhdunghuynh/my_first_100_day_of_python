@@ -18,7 +18,7 @@ appeared_question_number = []
 
 while quiz_program.question_level < 10:
 
-    a_random_question_number = randint(0, len(question_bank))
+    a_random_question_number = randint(0, len(question_bank) - 1)
     while a_random_question_number in appeared_question_number:
         a_random_question_number = randint(0, len(question_bank))
     appeared_question_number.append(a_random_question_number)
