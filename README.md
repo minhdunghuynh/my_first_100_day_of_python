@@ -27,5 +27,7 @@ I also built my first self-designed, text-based **Pokémon Battle game** on Day 
 
 ### November 2026
 
-I continued learning about more data types such as dictionaries, then moved toward more challenging projects with a Blackjack capstone. I also learned the basics of object-oriented programming (OOP) through Python quizzes and different projects.
+I practised combining functions, loops, conditionals, and dictionaries in larger projects, including a Blackjack game and a coffee machine. Building the coffee machine again with classes, then making a quiz program, introduced me to object-oriented programming and splitting code across multiple files.
+
+I also started using Python's Turtle graphics. I made drawings with shapes, colours, and random movement, then built an Etch A Sketch game with keyboard controls and a turtle race where players can bet on a colour.
 
